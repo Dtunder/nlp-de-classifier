@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+transformers
+langdetect
+pandas
+streamlit
+httpx
+tqdm
+pytest
+pydantic
+torch
